@@ -5,3 +5,4 @@
 * see past events
 
 # Service layout
+![lifebook calendar](https://github.com/mkcoder/lifebook/blob/develop/lifebook%20architecture-lifebook.calendar.jpg)
