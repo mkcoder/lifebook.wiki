@@ -4,5 +4,5 @@
 * ability to set monthly goals
 * see past events
 
-# Service layout
+# calendar architecture layout
 ![lifebook calendar](https://github.com/mkcoder/lifebook/blob/develop/lifebook%20architecture-lifebook.calendar.jpg)
