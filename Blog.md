@@ -1,4 +1,24 @@
 A series of blog post that will go live
+### my take on backend for frontend
+#### March 24, 2019
+
+in this post I want to do a high level overview what is in my head about how this app loader will work and what is
+my idea of a BFF is for this app
+
+currently we have many apps in the pipeline:
+calendar
+reminders
+goal tracker
+journal entry
+daily tweets
+-- third party apps (future)
+etc... 
+
+the idea is we will let the user login, once the user logins we will then load the app loader this will be a screen that will host all the apps for this user. 
+these apps will be just three things (icon image, app name, app ui endpoint)
+when the user interacts with the app the app loader will make a request to the ui endpoint, whether this is a asp.net controller or just end point is out of the scope of this discussion what we are concerned about is the html div and this content that is returned.
+
+but the interesting concept is the environment we load these apps should things like client id or other required fields the ui can use to make the request
 
 ### why we choose eventstore over other datastores
 in the beginning of the app I was really confused about which datastore to go with [eventstore](https://eventstore.org), [ravendb](https://ravendb.net), [postgres + marten](https://jasperfx.github.io/marten/). 
