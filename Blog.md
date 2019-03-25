@@ -20,6 +20,7 @@ when the user interacts with the app the app loader will make a request to the u
 
 but the interesting concept is the environment we load these apps should things like client id or other required fields the ui can use to make the request
 
+![app loader design](https://github.com/mkcoder/lifebook/blob/develop/assets/lifebook%20architecture-lifebook.core.apploader.png)
 ### why we choose eventstore over other datastores
 in the beginning of the app I was really confused about which datastore to go with [eventstore](https://eventstore.org), [ravendb](https://ravendb.net), [postgres + marten](https://jasperfx.github.io/marten/). 
 
