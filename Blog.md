@@ -1,4 +1,30 @@
 A series of blog post that will go live
+### event sourcing design discussion
+#### July 22, 2019
+in this series i want to jot down some ideas i have in my head of how we are going to implement Event Sourcing in our application, but i want to focus mostly on a particular tier of ES: EventStoreClient, EventReader, EventWriter, EventStoreConfiguration  
+
+Objective of each object:
+## EventStoreClient
+- Connects to a document datastore can retrieve or write document to it's data store
+- keeping in mind we should have an online and offline data store, just in case event store goes down
+- we will need a way to do something like fakeeventstore just in case we need it for testing
+
+## EventReader
+- a reader that is responsible for reading documents from the **connected datastore** and returning them
+- this doesn't return an object just documents
+
+## EventWriter
+- write an event or events to a **connected datastore**
+- how do we create an instance of it?
+
+## EventStoreConfiguration  
+- configuration for EventStoreClient
+- the configuration 
+
+## EventReplayer
+- replays an event return an to an aggregate model 
+- given an aggregate stream replays all the events for the aggregate and create an instance of the object
+
 ### my take on backend for frontend
 #### March 24, 2019
 
