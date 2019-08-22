@@ -59,7 +59,7 @@ Command:
 [User(Change the person's name)]: =Action[Click Save]> [Application] =Send> [Command(ChangePersonNameCommand)] =Append> [DataStore:Writer]
 # Query:
       [Application] =Request>  --------------------------
-                               |  GetPerson(Person:Guid)  | =Read> [DataStore:Reader]
+                               |  GetPerson(Person:Guid)  | <Read= [DataStore:Reader]
       [Application] <Response= ____________________________ 
 ```
 # Note you don't need two datastore for this work, your can hide the mechanism to the underlying datastructure behind a factory and depending on the key or query you return a client based on the type 🤷‍♂ 
