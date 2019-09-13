@@ -17,7 +17,8 @@
 <ul>
 </aside>
 <article id="caching">
-![process manager state diagram](https://github.com/mkcoder/lifebook/blob/develop/assets/lifebook%20architecture.png?raw=true)
+![process manager state diagram](https://github.com/mkcoder/lifebook/blob/develop/assets/lifebook%20architecture.png)
+![](https://github.com/mkcoder/lifebook/blob/develop/assets/lifebook%20architecture.png)
 The initial idea right now is process manager will be written using MediatR+Domain events. Each state will only be able to move to the next step. We will implement using retry logic using polly.net. 
 Beyond this process manager will be easily able to scale up without having too much load up time.
 </article>
