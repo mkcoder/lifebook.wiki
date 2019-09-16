@@ -20,7 +20,7 @@
 
 
 ![test](https://github.com/mkcoder/lifebook/blob/develop/assets/lifebook%20architecture.png)
-
+![idea](https://github.com/mkcoder/lifebook/blob/develop/assets/process%20manger%20idea-2.png)
 The initial idea right now is process manager will be written using MediatR+Domain events. Each state will only be able to move to the next step. We will implement using retry logic using polly.net. 
 Beyond this process manager will be easily able to scale up without having too much load up time.
 </article>
