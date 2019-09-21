@@ -1,0 +1,2 @@
+# DURING MY PROCESS OF CREATING THIS APPLICATION THESE ARE MY MISTAKES. THIS IS WHAT I WOULD DO DIFFERENTLY. THIS IS WHAT I WOULD CHANGE. THIS IS WHAT I DID CHANGE.
+## A series of blog post about my experience of developing this applications: my mistakes and my rectifications of those mistakes.
