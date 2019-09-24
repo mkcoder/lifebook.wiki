@@ -12,4 +12,4 @@ I exposed two underlying libraries to the services:
 2. **IConfigurationBuilder**: the configuration builder provided by microsoft.net
 
 ### How would i fix it
-1. Castle Windsor - Wrap the basic functionality of the DI framework so we can expose our singleton   
+1. Castle Windsor - Wrap the basic functionality of the DI framework so we can expose our interface that our clients or user bind to 
