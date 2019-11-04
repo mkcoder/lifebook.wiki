@@ -1,4 +1,5 @@
 <ul>
+<li><a href="https://github.com/mkcoder/lifebook/blob/develop/post/ProjectorArchitecture.md">Projectors</a></li>
 <li><a href="#caching">Caching</a></li>
 <li><a href="#processmanager">Process manager</a></li>
 </ul>
